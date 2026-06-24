@@ -70,8 +70,8 @@ Run the notebook on the full dataset and record the test-set metrics here:
 
 | Model | Gini | KS | Calibration |
 |-------|------|----|-----|
-| Champion (scorecard) | _to fill_ | _to fill_ | _to fill_ |
-| Challenger (LightGBM) | _to fill_ | _to fill_ | _to fill_ |
+| Champion (scorecard) | 0.501 | 0.378 | well-calibrated |
+| Challenger (LightGBM) | 0.525 | 0.392 | runs hot (weighted) |
 
 ## Possible extensions
 
